@@ -3,78 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lumina | Álbumes de Fotografía</title>
+    <title>Lumina | Fotografía Visual</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="bg-glow"></div>
-    
-    <header class="glass-nav">
-        <div class="logo">LUMINA<span>.</span></div>
-        <nav>
-            <a href="#albumes">Álbumes</a>
-            <a href="#concepto">Concepto</a>
-            <a href="#admin" class="admin-link">Gestión de Fotos</a>
-        </nav>
+    <header class="minimal-nav">
+        <div class="logo">LUMINA</div>
+        <div class="subtitle">Visual Archive</div>
     </header>
 
-    <main>
-        <section class="hero glass-card">
-            <h1>Álbumes de Fotografía</h1>
-            <p>Explora colecciones y portadas de lugares visitados con un estilo moderno, conceptual y translúcido.</p>
-        </section>
-
-        <section id="albumes" class="gallery-grid">
-            <div class="photo-card glass-card album-cover">
-                <div class="img-container">
-                    <img src="images/photo1.jpg" alt="Álbum Sistema y Control">
-                </div>
-                <div class="photo-info">
-                    <span class="badge">Álbum 01</span>
-                    <h3>Sistema y Control</h3>
-                    <p>Hardware, MDB y conexiones técnicas</p>
-                </div>
+    <main class="immersive-gallery">
+        <div class="photo-item">
+            <img src="images/photo1.jpg" alt="Sistema y Control" loading="lazy">
+            <div class="photo-overlay">
+                <span class="location">MDB+EXEC & GTM</span>
+                <h2>Sistema y Control</h2>
             </div>
-            
-            <div class="photo-card glass-card album-cover">
-                <div class="img-container">
-                    <img src="images/photo2.jpg" alt="Álbum Diagnóstico">
-                </div>
-                <div class="photo-info">
-                    <span class="badge">Álbum 02</span>
-                    <h3>Diagnóstico de Red</h3>
-                    <p>Pantallas GTM y versiones de firmware</p>
-                </div>
-            </div>
+        </div>
 
-            <div class="photo-card glass-card album-cover">
-                <div class="img-placeholder" style="background: linear-gradient(135deg, #8e44ad, #3498db);"></div>
-                <div class="photo-info">
-                    <span class="badge">Álbum 03</span>
-                    <h3>Soledad Monolítica</h3>
-                    <p>Arquitectura y paisajes de Almería</p>
-                </div>
+        <div class="photo-item">
+            <img src="images/photo2.jpg" alt="Diagnóstico de Red" loading="lazy">
+            <div class="photo-overlay">
+                <span class="location">Firmware v548</span>
+                <h2>Diagnóstico de Red</h2>
             </div>
+        </div>
 
-            <div class="photo-card glass-card album-cover">
-                <div class="img-placeholder" style="background: linear-gradient(135deg, #d35400, #c0392b);"></div>
-                <div class="photo-info">
-                    <span class="badge">Álbum 04</span>
-                    <h3>Horizonte Líquido</h3>
-                    <p>Reflejos y costas de la Costa Amalfitana</p>
-                </div>
+        <div class="photo-item placeholder-item" style="background: #111;">
+            <div class="photo-overlay">
+                <span class="location">Almería, España</span>
+                <h2>Soledad Monolítica</h2>
             </div>
-        </section>
+        </div>
 
-        <section id="admin" class="admin-section glass-card">
-            <h2>Gestión de Contenido</h2>
-            <p>Envía nuevas fotos por chat y las organizaré automáticamente como portadas de nuevos álbumes en tu web alojada en GitHub Pages.</p>
-        </section>
+        <div class="photo-item placeholder-item" style="background: #161616;">
+            <div class="photo-overlay">
+                <span class="location">Costa Amalfitana</span>
+                <h2>Horizonte Líquido</h2>
+            </div>
+        </div>
     </main>
 
-    <footer class="glass-footer">
-        <p>&copy; 2026 Lumina Photography. Todos los derechos reservados.</p>
+    <footer class="minimal-footer">
+        <p>&copy; 2026 Lumina. Las imágenes hablan por sí solas.</p>
     </footer>
 </body>
 </html>

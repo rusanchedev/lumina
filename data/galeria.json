@@ -4,31 +4,25 @@
   "secciones": [
     {
       "nombre": "Ría de Vigo",
-      "descripcion": "",
+      "descripcion": "Aquí podrás ver una selección de imágenes sacadas por la ría de Vigo",
       "fotos": [
         {
           "imagen": "/originales/photo3.jpg",
           "titulo": "Aviación y Tránsito",
           "lugar": "Ría de Vigo",
-          "fecha": ""
+          "fecha": "2026-11-29"
         }
       ]
     },
     {
-      "nombre": "Sistemas",
-      "descripcion": "",
+      "nombre": "Comida",
+      "descripcion": "En estas fotos podrás ver platos de comida sacados por los restaurantes gallegos",
       "fotos": [
         {
-          "imagen": "/originales/photo1.jpg",
-          "titulo": "Sistema y Control",
-          "lugar": "MDB+EXEC & GTM",
-          "fecha": ""
-        },
-        {
-          "imagen": "/originales/photo2.jpg",
-          "titulo": "Diagnóstico de Red",
-          "lugar": "Firmware v548",
-          "fecha": ""
+          "imagen": "/originales/1000009692.jpg",
+          "titulo": "Comida",
+          "lugar": "Casa Gazpara - Carballiño",
+          "fecha": "2026-11-29"
         }
       ]
     }

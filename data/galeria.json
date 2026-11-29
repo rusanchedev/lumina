@@ -43,6 +43,18 @@
           "fecha": "2022-11-18"
         }
       ]
+    },
+    {
+      "nombre": "Paisajes",
+      "descripcion": "Aquí podrás ver una selección de fotos de paisajes tanto gallegos como de toda España",
+      "fotos": [
+        {
+          "imagen": "/originales/1000009721.jpg",
+          "titulo": "Caballos",
+          "lugar": "Pobra do Caramiñal - Curota",
+          "fecha": "2026-11-29"
+        }
+      ]
     }
   ]
 }

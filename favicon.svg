@@ -1,13 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <title>Lumina</title>
   <rect width="64" height="64" rx="14" fill="#0a0d12"/>
-  <path d="M35.5 17.5 L61 9 V30 L35.5 23 Z" fill="#3498db" opacity=".38"/>
-  <path d="M28.5 17.5 L3 9 V30 L28.5 23 Z" fill="#3498db" opacity=".38"/>
-  <path d="M25 54 L28.6 28 H35.4 L39 54 Z" fill="#f2f4f7"/>
-  <path d="M26.7 41 H37.3 L37.9 46 H26.1 Z" fill="#3498db"/>
-  <rect x="24.5" y="25" width="15" height="3.2" rx="1" fill="#f2f4f7"/>
-  <rect x="27.8" y="15.5" width="8.4" height="9.5" rx="1.2" fill="#3498db"/>
-  <circle cx="32" cy="20.2" r="2.6" fill="#ffffff"/>
-  <path d="M26.5 15.8 L32 9.5 L37.5 15.8 Z" fill="#f2f4f7"/>
-  <path d="M9 55.5 Q14 52.5 19 55.5 T29 55.5 T39 55.5 T49 55.5 T59 55.5" fill="none" stroke="#3498db" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="25.2" fill="none" stroke="#f2f4f7" stroke-width="2.4"/>
+  <circle cx="32" cy="32" r="22" fill="#3498db"/>
+  <g fill="none" stroke="#0a0d12" stroke-width="2.2" stroke-linecap="round"><path d="M32.00 23.50 L46.27 15.26"/><path d="M39.36 27.75 L53.63 35.99"/><path d="M39.36 36.25 L39.36 52.73"/><path d="M32.00 40.50 L17.73 48.74"/><path d="M24.64 36.25 L10.37 28.01"/><path d="M24.64 27.75 L24.64 11.27"/></g>
+  <path d="M32.00 23.50 L39.36 27.75 L39.36 36.25 L32.00 40.50 L24.64 36.25 L24.64 27.75 Z" fill="#0a0d12"/>
+  <circle cx="34.6" cy="29.4" r="2.1" fill="#ffffff"/>
 </svg>

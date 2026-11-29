@@ -9,6 +9,9 @@ for (const t of [180, 192, 512]) {
   await sharp(svg, { density: 72 * (t / 64) }).resize(t, t).png().toFile(`iconos/icono-${t}.png`);
 }
 // Versión "maskable": fondo a sangre para que Android pueda recortarla en círculo.
-const lleno = svg.toString().replace('rx="14"', 'rx="0"').replace('<path', '<g transform="translate(9.6 9.6) scale(.7)"><path').replace('</svg>', '</g></svg>');
+// Todo lo que va después del fondo (<rect>) se reduce al 70 % para quedar en la zona segura.
+const lleno = svg.toString()
+  .replace(/<rect([^>]*)rx="14"([^>]*)\/>/, '<rect$1rx="0"$2/><g transform="translate(9.6 9.6) scale(.7)">')
+  .replace('</svg>', '</g></svg>');
 await sharp(Buffer.from(lleno), { density: 72 * 8 }).resize(512, 512).png().toFile('iconos/icono-maskable-512.png');
 console.log('Iconos creados en iconos/');

@@ -25,6 +25,17 @@ await mkdir(path.join(SALIDA, 'fotos'), { recursive: true });
 await mkdir(CACHE, { recursive: true });
 for (const f of ESTATICOS) if (await existe(f)) await cp(f, path.join(SALIDA, f), { recursive: true });
 
+// Añade ?v=<hash> a styles.css y app.js en index.html para que los navegadores
+// descarguen siempre la versión nueva en vez de la guardada en caché.
+{
+  let html = await readFile(path.join(SALIDA, 'index.html'), 'utf8');
+  for (const f of ['styles.css', 'app.js']) {
+    const h = createHash('sha1').update(await readFile(f)).digest('hex').slice(0, 8);
+    html = html.replaceAll(`"${f}"`, `"${f}?v=${h}"`);
+  }
+  await writeFile(path.join(SALIDA, 'index.html'), html);
+}
+
 const manifiesto = {};
 let errores = 0;
 for (const rel of imagenes) {

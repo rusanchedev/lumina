@@ -4,8 +4,8 @@
 //   si no hay conexión, la copia guardada.
 // - Fotos (fotos/*.avif|webp): sus nombres llevan un hash y nunca cambian, así que se
 //   sirven desde la caché en cuanto se han visto una vez.
-const VERSION = 'lumina-v1';
-const BASE = ['./', 'index.html', 'styles.css', 'app.js', 'data/galeria.json', 'fotos/manifest.json', 'favicon.svg'];
+const VERSION = 'lumina-v2';
+const BASE = ['./', 'index.html', 'data/galeria.json', 'fotos/manifest.json', 'favicon.svg'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(BASE)).then(() => self.skipWaiting()));
@@ -37,7 +37,7 @@ self.addEventListener('fetch', (e) => {
   }
 
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request, { cache: 'no-cache' })
       .then((r) => {
         if (r.ok) caches.open(VERSION).then((c) => c.put(e.request, r.clone()));
         return r;

@@ -280,7 +280,7 @@ a {
     left: 0;
     bottom: 0;
     width: 100%;
-    padding: 2rem 2.5rem calc(2rem + env(safe-area-inset-bottom));
+    padding: 2rem 2.5rem calc(3rem + env(safe-area-inset-bottom));
     display: flex;
     flex-direction: column;
     background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0));
@@ -288,7 +288,7 @@ a {
 }
 
 @media (max-width: 600px) {
-    .visor-pie { padding: 1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom)); }
+    .visor-pie { padding: 2rem 1.25rem calc(4.5rem + env(safe-area-inset-bottom)); }
     .visor-pie h2 { font-size: 1.15rem; }
     .visor-pie .location { letter-spacing: 2px; }
     .visor-cerrar { top: calc(1rem + env(safe-area-inset-top)); right: 1rem; }

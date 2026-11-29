@@ -1,0 +1,12 @@
+{
+  "name": "paisajes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/procesar.mjs",
+    "serve": "npx --yes serve _site"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

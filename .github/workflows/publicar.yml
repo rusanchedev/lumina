@@ -1,0 +1,62 @@
+name: Publicar web
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Quitar GPS de los originales
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libimage-exiftool-perl >/dev/null
+          exiftool -q -overwrite_original -r -ext jpg -ext jpeg -ext png -ext webp \
+            -gps:all= -xmp-exif:all= -xmp:geotag= originales || true
+          if [ -n "$(git status --porcelain originales)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add originales
+            git commit -m "Quitar GPS de las fotos originales"
+            git pull --rebase && git push
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/cache@v4
+        with:
+          path: .cache/fotos
+          key: fotos-${{ hashFiles('originales/**') }}
+          restore-keys: fotos-
+
+      - run: npm ci
+      - run: node scripts/procesar.mjs
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  desplegar:
+    needs: construir
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

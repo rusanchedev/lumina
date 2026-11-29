@@ -1,0 +1,51 @@
+# Panel de administración: https://app.pagescms.org
+# Las fotos se suben a /originales tal cual; la GitHub Action genera
+# las versiones para web (AVIF/WebP, 800–3840 px) y quita el GPS.
+media:
+  input: originales
+  output: /originales
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: galeria
+    label: Galería
+    type: file
+    path: data/galeria.json
+    format: json
+    fields:
+      - name: titulo
+        label: Título de la web
+        type: string
+      - name: subtitulo
+        label: Subtítulo
+        type: string
+      - name: secciones
+        label: Secciones
+        type: object
+        list: true
+        fields:
+          - name: nombre
+            label: Nombre de la sección
+            type: string
+            required: true
+          - name: descripcion
+            label: Descripción (opcional)
+            type: text
+          - name: fotos
+            label: Fotos
+            type: object
+            list: true
+            fields:
+              - name: imagen
+                label: Foto
+                type: image
+                required: true
+              - name: titulo
+                label: Título
+                type: string
+              - name: lugar
+                label: Lugar
+                type: string
+              - name: fecha
+                label: Fecha
+                type: date

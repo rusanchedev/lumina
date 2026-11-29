@@ -1,0 +1,36 @@
+{
+  "titulo": "Lumina",
+  "subtitulo": "Visual Archive",
+  "secciones": [
+    {
+      "nombre": "Ría de Vigo",
+      "descripcion": "",
+      "fotos": [
+        {
+          "imagen": "/originales/photo3.jpg",
+          "titulo": "Aviación y Tránsito",
+          "lugar": "Ría de Vigo",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "nombre": "Sistemas",
+      "descripcion": "",
+      "fotos": [
+        {
+          "imagen": "/originales/photo1.jpg",
+          "titulo": "Sistema y Control",
+          "lugar": "MDB+EXEC & GTM",
+          "fecha": ""
+        },
+        {
+          "imagen": "/originales/photo2.jpg",
+          "titulo": "Diagnóstico de Red",
+          "lugar": "Firmware v548",
+          "fecha": ""
+        }
+      ]
+    }
+  ]
+}

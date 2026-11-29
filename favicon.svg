@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Lumina</title>
+  <rect width="64" height="64" rx="14" fill="#0a0d12"/>
+  <path d="M35.5 17.5 L61 9 V30 L35.5 23 Z" fill="#3498db" opacity=".38"/>
+  <path d="M28.5 17.5 L3 9 V30 L28.5 23 Z" fill="#3498db" opacity=".38"/>
+  <path d="M25 54 L28.6 28 H35.4 L39 54 Z" fill="#f2f4f7"/>
+  <path d="M26.7 41 H37.3 L37.9 46 H26.1 Z" fill="#3498db"/>
+  <rect x="24.5" y="25" width="15" height="3.2" rx="1" fill="#f2f4f7"/>
+  <rect x="27.8" y="15.5" width="8.4" height="9.5" rx="1.2" fill="#3498db"/>
+  <circle cx="32" cy="20.2" r="2.6" fill="#ffffff"/>
+  <path d="M26.5 15.8 L32 9.5 L37.5 15.8 Z" fill="#f2f4f7"/>
+  <path d="M9 55.5 Q14 52.5 19 55.5 T29 55.5 T39 55.5 T49 55.5 T59 55.5" fill="none" stroke="#3498db" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

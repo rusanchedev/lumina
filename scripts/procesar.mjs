@@ -10,7 +10,7 @@ import sharp from 'sharp';
 const ANCHOS = [800, 1600, 2560, 3840];
 const SALIDA = '_site';
 const CACHE = '.cache/fotos';
-const ESTATICOS = ['index.html', 'styles.css', 'app.js', 'CNAME', 'data/galeria.json'];
+const ESTATICOS = ['index.html', 'styles.css', 'app.js', 'sw.js', 'manifest.webmanifest', 'favicon.svg', 'iconos', 'CNAME', 'data/galeria.json'];
 
 const existe = (p) => access(p).then(() => true, () => false);
 
